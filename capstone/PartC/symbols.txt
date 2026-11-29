@@ -1,0 +1,9 @@
+# Roll No: 2501420018 | K=18 | K mod 3=0
+# User-defined labels and variables: SYMBOL = ADDRESS
+LOOP = 0
+BLACK = 10
+DRAW = 14
+FILL = 16
+PTR = 17
+ROWS = 18
+ROW_LOOP = 22

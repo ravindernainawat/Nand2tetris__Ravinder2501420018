@@ -1,0 +1,1 @@
+Genuine screenshots supplied in the chat show successful CPU.tst, Memory.tst and ComputerAdd runs. Those screenshots are not included in this repository commit. Add them under Evidence/PartA/ if needed. ComputerMax, ComputerRect and CPU Emulator visual evidence have not been provided.

@@ -1,0 +1,13 @@
+CAPSTONE VERIFICATION NOTES
+
+Genuine Hardware Simulator screenshots supplied:
+- CPU.tst: PASS (Evidence/PartA/CPU_Test.png)
+- Memory.tst: PASS (Evidence/PartA/Memory_Test.png)
+- ComputerAdd: PASS (Evidence/PartA/Computer_Test.png)
+
+Not evidenced as completed:
+- ComputerMax.tst and ComputerRect.tst
+- Official assembler comparison runs for Add.asm, Max.asm, Rect.asm and Pong.asm
+- Visual execution of Box.hack in the CPU Emulator
+
+The source and local smoke tests are provided, but the above missing runs should not be described as passed.

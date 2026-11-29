@@ -1,0 +1,1 @@
+Supporting HDL chips are already present in the repository's existing 01/, 02/ and 03/ lab folders. Keep those folders intact and make the required chips available in the Hardware Simulator's working directory.

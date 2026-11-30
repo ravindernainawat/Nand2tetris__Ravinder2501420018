@@ -1,1 +1,0 @@
-Run the official CPU.tst, Memory.tst and Computer test scripts in the Hardware Simulator. Static source checks do not replace official simulator tests.

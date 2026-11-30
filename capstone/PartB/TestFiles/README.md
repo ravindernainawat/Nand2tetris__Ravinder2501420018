@@ -1,1 +1,0 @@
-AssemblerFeatureTest.asm checks first-pass labels, second-pass variable allocation from RAM[16], and K=18 symbol export.
